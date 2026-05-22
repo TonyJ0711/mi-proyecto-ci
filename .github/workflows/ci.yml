@@ -37,7 +37,6 @@ jobs:
 
       - name: Ejecutar pruebas
         run: |
-          pytest
+          python -m pytest 
       - name: Ejecutar Aplicacion
         run: python app/calculadora.py
-        
